@@ -1,0 +1,28 @@
+# Personal runtime data: never publish login sessions or transaction records.
+MonoData/
+**/MonoData/
+
+# Build outputs and local backups.
+build/
+dist/
+.release-staging/
+*.spec
+
+# Python cache and local tooling.
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.venv/
+venv/
+
+# Local logs, secrets and environment files.
+*.log
+.env
+.env.*
+*.db
+*.sqlite
+*.sqlite3
+
+# Superseded design files kept only for local rollback.
+assets/archive/
